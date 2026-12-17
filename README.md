@@ -15,10 +15,15 @@ meaningful insights from data.
 - Power BI
 - Data Cleaning and Data Visualization
 
-### 💼 Experience
-- Data Analytics Intern – Galactix Solutions
-- 2 months of internship experience
+### 💼 Internship Experience
 
+- Data Analytics Intern | Galactix Solutions
+
+- Duration: 2 Months
+
+- Gained practical experience in Data Analytics.
+- Worked with datasets and data analysis workflows.
+- Developed skills in data cleaning and visualization.
 ### 📊 Areas of Interest
 - Data Analysis
 - Exploratory Data Analysis (EDA)
